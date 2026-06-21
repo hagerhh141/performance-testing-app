@@ -1,0 +1,6 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1782078486798,653,visit Register page,200,OK,Todo App 1-1,text,true,,3067,123,1,1,https://todo.qacart.com/signup,649,0,563
+1782078487454,229,Register API,201,Created,Todo App 1-1,text,true,,1392,311,1,1,https://todo.qacart.com/api/v1/users/register,229,0,0
+1782078487729,133,Get Tasks,200,OK,Todo App 1-1,text,true,,786,353,1,1,https://todo.qacart.com/api/v1/tasks,133,0,0
+1782078487863,102,Add Todo,201,Created,Todo App 1-1,text,true,,940,464,1,1,https://todo.qacart.com/api/v1/tasks,102,0,0
+1782078487966,128,Get Tasks,200,OK,Todo App 1-1,text,true,,947,353,1,1,https://todo.qacart.com/api/v1/tasks,128,0,0
